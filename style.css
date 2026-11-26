@@ -1,0 +1,8 @@
+body {
+  background: linear-gradient(135deg, #f2f7ff, #f9f3ff);
+  min-height: 100vh;
+}
+.container { max-width: 760px; }
+header h1 { font-weight: 700; color: #344767; }
+.card { border: 0; border-radius: 1rem; }
+textarea { resize: vertical; }
