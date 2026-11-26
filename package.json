@@ -1,0 +1,8 @@
+{
+  "name": "hitokoto-board",
+  "version": "1.0.0",
+  "description": "今日のひとこと掲示板",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "express": "^4.21.2", "pug": "^3.0.3" }
+}
